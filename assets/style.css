@@ -57,7 +57,7 @@ label { font-size: .875rem; }
 
 /* logowanie i komunikaty */
 body:has(.gate) { justify-content: center; }
-.gate { max-width: 27rem; margin: 1.25rem auto; padding: 2rem 1.75rem; }
+.gate { max-width: 27rem; margin: auto; padding: 2rem 1.75rem; }
 .gate:has(form) { width: calc(100% - 2rem); padding: 2.25rem 2rem 2rem; background: var(--card); border-radius: 28px; box-shadow: var(--lift); }
 .gate h1 { margin-bottom: 1.25rem; }
 .gate-text { font-size: 1.25rem; }
@@ -280,3 +280,7 @@ input[type=file] { padding: .4rem; }
     .viewer-foot { padding: 0 .75rem; gap: .6rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* stopka z autorem */
+.credit { margin-top: auto; padding: 1.5rem 1rem; text-align: center; color: var(--soft); font-size: .875rem; }
+.gate ~ .credit { margin-top: 0; }

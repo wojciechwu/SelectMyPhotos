@@ -16,5 +16,6 @@
     <p class="flash <?= $flash[1] ? 'flash-error' : '' ?>" role="<?= $flash[1] ? 'alert' : 'status' ?>"><?= e($flash[0]) ?></p>
 <?php endif ?>
 <?= $content ?>
+<footer class="credit">Wykonanie galerii: <a href="https://netidea.pl" target="_blank" rel="noopener">Wojciech Wendt</a></footer>
 </body>
 </html>
